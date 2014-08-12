@@ -13,4 +13,4 @@ The N64 controller communicates with the N64 via 1-line serial communication.  T
 
 (Will place a picture of the protocol.  until then go to [Protocol](http://www.mixdown.ca/n64dev/) )
 
-In order for the controller to acknowledge the control device (in this case the control device is a DE2 board) an 8-bit message of 0x01 has to be sent to the controller.  _Immediately_after the
+In order for the controller to acknowledge the control device (in this case the control device is a DE2 board) an 8-bit message of 0x01 has to be sent to the controller.  The controller will _immediately_ respond with 32 bits of information.  The first 16 bits represent the status of a button.  The last 16 bits of the message contain two 8-bit signed ints giving the position of the joystick on the Cartesian Plane.  
