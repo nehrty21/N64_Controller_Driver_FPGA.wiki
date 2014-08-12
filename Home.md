@@ -18,3 +18,5 @@ In order for the controller to acknowledge the control device (in this case the 
 ### Issues
 
 #### Line Echoes
+
+There is a possibility that signal was echoing back along the line causing an extra bit to be inserted into the return message.  This insertion would cause the data to shift by one.  However, this error would arbitrarily show itself.  One possible fix, which was not tested, is to insert a dampening resistor onto the serial line.  
