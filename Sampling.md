@@ -1,0 +1,1 @@
+This page will describe the sampling.vhd file
