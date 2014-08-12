@@ -3,7 +3,9 @@ Welcome to the N64_Controller_Driver_FPGA wiki!
 
 ## Introduction
 
-This project is a Quartus project file that allows an Altera DE2 board to interface with a Nintendo 64 controller.
+This project is a Quartus project file that allows an Altera DE2 board to interface with a Nintendo 64 controller.  The code is written in VHDL and it put together using a block diagram file.  
+
+I will echo recommendations given by others who have completed similar N64 drivers.  The N64 controller communicates _very_ quickly.  A microcontroller or FPGA with a clock speed of at least 20 Mhz is recommended.  For this project, the DE2 has a clock of 80 Mhz.
 
 This wiki is a work in progress.
 
