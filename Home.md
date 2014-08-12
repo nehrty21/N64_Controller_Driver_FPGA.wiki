@@ -14,10 +14,12 @@ This wiki is a work in progress.
 
 The N64 controller communicates with the N64 via 1-line serial communication.  The devices are falling-edge sensitive.  
 
- Waveform for a '1' bit
+ **Waveform for a '1' bit**
+
 ![Waveform for a '1' bit](http://i.imgur.com/3Idw8qt.png)
 
-Waveform for a '0' bit
+**Waveform for a '0' bit**
+
 ![Waveform for a '0' bit](http://i.imgur.com/V65Kmbv.png)
  
 
@@ -26,7 +28,22 @@ Waveform for a '0' bit
 
 (Will place a picture of the protocol.  until then go to [Protocol](http://www.mixdown.ca/n64dev/) )
 
-In order for the controller to acknowledge the control device (in this case the control device is a DE2 board) a 9-bit message of 0b000000011 has to be sent to the controller.  The controller will _immediately_ respond with 32 bits of information.  The first 16 bits represent the status of a button.  The last 16 bits of the message contain two 8-bit signed ints giving the position of the joystick on the Cartesian Plane. 
+In order for the controller to acknowledge the control device (in this case the control device is a DE2 board) a 9-bit 'poll' message of 0b000000011 has to be sent to the controller.  The controller will _immediately_ respond with 32 bits of information.  
+
+**Poll and Reply**
+
+![](http://i.imgur.com/Wlgl6pV.png)
+
+
+**Button-Bit Assignments**
+
+![](http://i.imgur.com/PzrkhcB.png)
+
+The first 16 bits represent the status of a button.  The last 16 bits of the message contain two 8-bit signed ints giving the position of the joystick on the Cartesian Plane. 
+
+**Poll and Response As Seen from an O-scope**
+
+![](http://i.imgur.com/zWU56by.jpg)
 
 ### Issues
 
