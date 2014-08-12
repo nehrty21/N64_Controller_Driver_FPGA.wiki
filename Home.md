@@ -6,3 +6,11 @@ Welcome to the N64_Controller_Driver_FPGA wiki!
 This project is a Quartus project file that allows an Altera DE2 board to interface with a Nintendo 64 controller.
 
 This wiki is a work in progress.
+
+## Nintendo 64 Communication Protocol
+
+The N64 controller communicates with the N64 via 1-line serial communication.  The devices are falling-edge sensitive.  
+
+(Will place a picture of the protocol.  until then go to [Protocol](http://www.mixdown.ca/n64dev/) )
+
+In order for the controller to acknowledge the control device (in this case the control device is a DE2 board) an 8-bit message of 0x01 has to be sent to the controller.  _Immediately_after the
