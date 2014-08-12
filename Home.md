@@ -14,10 +14,13 @@ This wiki is a work in progress.
 
 The N64 controller communicates with the N64 via 1-line serial communication.  The devices are falling-edge sensitive.  
 
+ Waveform for a '1' bit
 ![Waveform for a '1' bit](http://i.imgur.com/3Idw8qt.png)
-Waveform for a '1' bit
-![Waveform for a '0' bit](http://i.imgur.com/V65Kmbv.png)
+
 Waveform for a '0' bit
+![Waveform for a '0' bit](http://i.imgur.com/V65Kmbv.png)
+ 
+
 
 
 
